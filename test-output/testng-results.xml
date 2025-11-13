@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T12:16:28 IST" name="Default suite" finished-at="2025-08-21T12:20:51 IST" duration-ms="263833">
+    <groups>
+      <group name="calendar">
+        <method signature="GradingFlow.clickOnGradingAssesementUnderHumburgerButton()[pri:0, instance:testScript.DummyTest@55182842]" name="clickOnGradingAssesementUnderHumburgerButton" class="flows.GradingFlow"/>
+      </group> <!-- calendar -->
+    </groups>
+    <test started-at="2025-08-21T12:16:28 IST" name="Default test" finished-at="2025-08-21T12:20:51 IST" duration-ms="263833">
+      <class name="testScript.DummyTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:16:27 IST" name="beforeSuite" finished-at="2025-08-21T12:16:28 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:16:28 IST" name="setUp" finished-at="2025-08-21T12:16:53 IST" duration-ms="25829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestResult)[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:16:53 IST" name="beforeMethod" finished-at="2025-08-21T12:16:54 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=GradingFlow.clickOnGradingAssesementUnderHumburgerButton()[pri:0, instance:testScript.DummyTest@55182842] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="clickOnGradingAssesementUnderHumburgerButton()[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:16:54 IST" name="clickOnGradingAssesementUnderHumburgerButton" finished-at="2025-08-21T12:17:12 IST" duration-ms="18258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnGradingAssesementUnderHumburgerButton -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:17:12 IST" name="afterMethod" finished-at="2025-08-21T12:17:12 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickOnGradingAssesementUnderHumburgerButton status=SUCCESS method=GradingFlow.clickOnGradingAssesementUnderHumburgerButton()[pri:0, instance:testScript.DummyTest@55182842] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestResult)[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:17:12 IST" name="beforeMethod" finished-at="2025-08-21T12:17:12 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=DummyTest.test()[pri:0, instance:testScript.DummyTest@55182842] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="test()[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:17:12 IST" name="test" finished-at="2025-08-21T12:20:50 IST" duration-ms="218310" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.5', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [2c7b0ed6-bcc4-4135-8ddf-db8615f90bd7, findElement {value=//XCUIElementTypeStaticText[@name='Trainee PIC'], using=xpath}]
+Capabilities {appium:autoAcceptAlerts: true, appium:automationName: XCUITest, appium:bundleId: com.interglobe.tmsuat, appium:databaseEnabled: false, appium:deviceName: iPad Pro 13-inch (M4), appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:platformVersion: 18.5, appium:takesScreenshot: true, appium:udid: F6DD1A71-29C4-4C13-9CF3-33E..., appium:wdaLaunchTimeout: 20000, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 2c7b0ed6-bcc4-4135-8ddf-db8615f90bd7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '15.5', java.version: '21.0.7'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [2c7b0ed6-bcc4-4135-8ddf-db8615f90bd7, findElement {value=//XCUIElementTypeStaticText[@name='Trainee PIC'], using=xpath}]
+Capabilities {appium:autoAcceptAlerts: true, appium:automationName: XCUITest, appium:bundleId: com.interglobe.tmsuat, appium:databaseEnabled: false, appium:deviceName: iPad Pro 13-inch (M4), appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:platformVersion: 18.5, appium:takesScreenshot: true, appium:udid: F6DD1A71-29C4-4C13-9CF3-33E..., appium:wdaLaunchTimeout: 20000, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 2c7b0ed6-bcc4-4135-8ddf-db8615f90bd7
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at pageObjectRepo.TraineeGradingPage.selectCrewStatus(TraineeGradingPage.java:219)
+at testScript.DummyTest.test(DummyTest.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:20:50 IST" name="afterMethod" finished-at="2025-08-21T12:20:50 IST" duration-ms="262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test status=FAILURE method=DummyTest.test()[pri:0, instance:testScript.DummyTest@55182842] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:20:50 IST" name="tearDown" finished-at="2025-08-21T12:20:51 IST" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:testScript.DummyTest@55182842]" started-at="2025-08-21T12:20:52 IST" name="afterSuite" finished-at="2025-08-21T12:20:52 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- testScript.DummyTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
